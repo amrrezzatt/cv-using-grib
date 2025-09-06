@@ -1,0 +1,237 @@
+/* General Styles */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.cv-container {
+    width: 21cm; /* A4 paper width */
+    height: 29.7cm; /* A4 paper height */
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-rows: auto 1fr;
+    margin: 0 auto; /* Added for horizontal centering */
+}
+
+
+/* Header Section */
+.header {
+    background-color: #f7a63d;
+    color: #fff;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.header-image-container {
+    padding-left: 20px;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+}
+
+.header-info h1 {
+    margin: 0;
+    font-size: 2.5em;
+    font-weight: normal;
+}
+
+.header-info .profession {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.header-info .description {
+    margin-top: 5px;
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+
+/* Main Content Section */
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 0;
+}
+
+.left-column {
+    background-color: #fff;
+    padding: 20px 0 20px 20px;
+    border-right: 2px solid #f7a63d;
+}
+
+.right-column {
+    background-color: #fff;
+    padding: 20px;
+}
+
+/* Common Section Styles */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.right-column h2 {
+    background-color: #f7a63d;
+    color: #fff;
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+/* Contact Section */
+.contact ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact li {
+    margin-bottom: 10px;
+}
+
+.contact li i {
+    color: #f7a63d;
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Languages Section */
+.language-item p {
+    margin-bottom: 5px;
+}
+
+.progress-bar {
+    background-color: #eee;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress {
+    background-color: #f7a63d;
+    height: 100%;
+}
+/* Skills Section - Reversed Style */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.skill-item {
+    text-align: center;
+}
+
+.skill-circle-reversed {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f7a63d; /* لون الدائرة الخارجية الملونة */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+/* العنصر الوهمي لإنشاء الدائرة الداخلية البيضاء */
+.skill-circle-reversed::before {
+    content: '';
+    position: absolute;
+    width: 50px; /* حجم الدائرة البيضاء الداخلية */
+    height: 50px;
+    border-radius: 50%;
+    background-color: #fff;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1; /* لجعلها فوق الدائرة الملونة */
+}
+
+.skill-circle-reversed .skill-label {
+    position: relative; /* مهم لجعله فوق العنصر الوهمي */
+    font-weight: bold;
+    color: #f7a63d; /* لون النص داخل الدائرة البيضاء */
+    z-index: 2; /* تأكد من أن النص فوق الدائرة البيضاء */
+}
+
+/* Online Info Section */
+.online-links {
+    display: flex;
+    gap: 20px;
+}
+
+.link-item {
+    display: flex;
+    align-items: center;
+    color: #f7a63d;
+}
+
+.link-item i {
+    font-size: 1.5em;
+    margin-right: 5px;
+}
+
+/* Right Column Sections (Achievements, Education, Work) */
+.achievement-item, .education-item, .work-item {
+    margin-bottom: 20px;
+}
+
+.achievement-item h3, .education-item h3, .work-item h3 {
+    color: #555;
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+}
+
+.achievement-item p, .education-item p, .work-item p {
+    color: #777;
+    margin: 0;
+    line-height: 1.4;
+    font-size: 0.9em;
+}
+
+/* Footer Styles */
+.cv-footer {
+    display: flex;
+    width: 21cm;
+    height: 10px;
+    margin: 20px auto 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.color-segment {
+    flex-grow: 1;
+    height: 100%;
+}
+
+.color-segment.orange {
+    background-color: #f7a63d;
+}
+
+.color-segment.red {
+    background-color: #e74c3c;
+}
+
+.color-segment.blue {
+    background-color: #3498db;
+}
