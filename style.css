@@ -1,4 +1,3 @@
-/* General Styles */
 body {
     font-family: sans-serif;
     background-color: #f4f4f4;
@@ -7,17 +6,17 @@ body {
 }
 
 .cv-container {
-    width: 21cm; /* A4 paper width */
-    height: 29.7cm; /* A4 paper height */
+    width: 21cm; 
+    height: 29.7cm; 
     background-color: #fff;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
     display: grid;
     grid-template-rows: auto 1fr;
-    margin: 0 auto; /* Added for horizontal centering */
+    margin: 0 auto; 
 }
 
 
-/* Header Section */
+
 .header {
     background-color: #f7a63d;
     color: #fff;
@@ -57,7 +56,6 @@ body {
     line-height: 1.4;
 }
 
-/* Main Content Section */
 .main-content {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -75,7 +73,6 @@ body {
     padding: 20px;
 }
 
-/* Common Section Styles */
 .section {
     margin-bottom: 25px;
 }
@@ -94,7 +91,6 @@ body {
     font-size: 1.2em;
 }
 
-/* Contact Section */
 .contact ul {
     list-style: none;
     padding: 0;
@@ -112,7 +108,6 @@ body {
     text-align: center;
 }
 
-/* Languages Section */
 .language-item p {
     margin-bottom: 5px;
 }
@@ -129,7 +124,7 @@ body {
     background-color: #f7a63d;
     height: 100%;
 }
-/* Skills Section - Reversed Style */
+
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -146,35 +141,33 @@ body {
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    background-color: #f7a63d; /* لون الدائرة الخارجية الملونة */
+    background-color: #f7a63d; 
     display: flex;
     justify-content: center;
     align-items: center;
     margin: 0 auto;
 }
 
-/* العنصر الوهمي لإنشاء الدائرة الداخلية البيضاء */
 .skill-circle-reversed::before {
     content: '';
     position: absolute;
-    width: 50px; /* حجم الدائرة البيضاء الداخلية */
+    width: 50px; 
     height: 50px;
     border-radius: 50%;
     background-color: #fff;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    z-index: 1; /* لجعلها فوق الدائرة الملونة */
+    z-index: 1; 
 }
 
 .skill-circle-reversed .skill-label {
-    position: relative; /* مهم لجعله فوق العنصر الوهمي */
+    position: relative; 
     font-weight: bold;
-    color: #f7a63d; /* لون النص داخل الدائرة البيضاء */
-    z-index: 2; /* تأكد من أن النص فوق الدائرة البيضاء */
+    color: #f7a63d; 
+    z-index: 2; 
 }
 
-/* Online Info Section */
 .online-links {
     display: flex;
     gap: 20px;
@@ -191,7 +184,6 @@ body {
     margin-right: 5px;
 }
 
-/* Right Column Sections (Achievements, Education, Work) */
 .achievement-item, .education-item, .work-item {
     margin-bottom: 20px;
 }
@@ -209,7 +201,6 @@ body {
     font-size: 0.9em;
 }
 
-/* Footer Styles */
 .cv-footer {
     display: flex;
     width: 21cm;
